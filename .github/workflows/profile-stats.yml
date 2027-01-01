@@ -1,0 +1,27 @@
+name: Profile pictures and numbers
+on:
+  schedule: [{ cron: "40 3,15 * * *" }]
+  push: { branches: [main], paths: ["scripts/build.mjs", "scripts/readme.mjs", ".github/workflows/profile-stats.yml"] }
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: profile-stats, cancel-in-progress: false }
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - name: Draw terminal, workflow, growth, benchmark and visits
+        run: node scripts/build.mjs
+        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+      - name: Write both README files, with the 3D theme of the day
+        run: node scripts/readme.mjs
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A README.md README.fa.md assets data
+          git diff --cached --quiet && exit 0
+          git commit -qm "Numbers of today"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1

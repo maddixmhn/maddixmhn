@@ -1,0 +1,202 @@
+{
+ "updated": "2027-01-01",
+ "days": {
+  "2026-12-14": {
+   "views": 1,
+   "visitors": 1,
+   "clones": 37
+  },
+  "2026-12-15": {
+   "views": 4,
+   "visitors": 4,
+   "clones": 31
+  },
+  "2026-12-16": {
+   "views": 1,
+   "visitors": 1,
+   "clones": 60
+  },
+  "2026-12-17": {
+   "views": 3,
+   "visitors": 3,
+   "clones": 94
+  },
+  "2026-12-18": {
+   "views": 1,
+   "visitors": 1,
+   "clones": 64
+  },
+  "2026-12-19": {
+   "views": 0,
+   "visitors": 0,
+   "clones": 92
+  },
+  "2026-12-20": {
+   "views": 2,
+   "visitors": 2,
+   "clones": 76
+  },
+  "2026-12-21": {
+   "views": 2,
+   "visitors": 2,
+   "clones": 428
+  },
+  "2026-12-22": {
+   "views": 3,
+   "visitors": 2,
+   "clones": 532
+  },
+  "2026-12-23": {
+   "views": 3,
+   "visitors": 3,
+   "clones": 215
+  },
+  "2026-12-24": {
+   "views": 8,
+   "visitors": 3,
+   "clones": 150
+  },
+  "2026-12-25": {
+   "views": 2,
+   "visitors": 2,
+   "clones": 106
+  },
+  "2026-12-26": {
+   "views": 8,
+   "visitors": 4,
+   "clones": 462
+  },
+  "2026-12-27": {
+   "views": 118,
+   "visitors": 20,
+   "clones": 1691
+  },
+  "2026-12-28": {
+   "views": 267,
+   "visitors": 16,
+   "clones": 2820
+  },
+  "2026-12-29": {
+   "views": 46,
+   "visitors": 18,
+   "clones": 3314
+  },
+  "2026-12-30": {
+   "views": 56,
+   "visitors": 29,
+   "clones": 1838
+  },
+  "2026-12-31": {
+   "views": 1,
+   "visitors": 1,
+   "clones": 239
+  },
+  "2027-01-01": {
+   "views": 0,
+   "visitors": 0,
+   "clones": 0
+  }
+ },
+ "last14": {
+  "soudaye-parvaz": {
+   "views": 135,
+   "visitors": 1,
+   "clones": 531
+  },
+  "arx-vpn": {
+   "views": 95,
+   "visitors": 20,
+   "clones": 634
+  },
+  "maddixmhn.github.io": {
+   "views": 51,
+   "visitors": 4,
+   "clones": 4561
+  },
+  "arx-ai": {
+   "views": 44,
+   "visitors": 4,
+   "clones": 812
+  },
+  "Maddix-tools": {
+   "views": 41,
+   "visitors": 7,
+   "clones": 496
+  },
+  "balerion": {
+   "views": 37,
+   "visitors": 2,
+   "clones": 320
+  },
+  "arx-os": {
+   "views": 28,
+   "visitors": 4,
+   "clones": 530
+  },
+  "DarkWhisper": {
+   "views": 23,
+   "visitors": 9,
+   "clones": 378
+  },
+  "arxcode": {
+   "views": 21,
+   "visitors": 6,
+   "clones": 654
+  },
+  "arx-arena": {
+   "views": 15,
+   "visitors": 8,
+   "clones": 371
+  },
+  "maddixmhn": {
+   "views": 13,
+   "visitors": 5,
+   "clones": 970
+  },
+  "x-ray": {
+   "views": 6,
+   "visitors": 4,
+   "clones": 694
+  },
+  "faranlms": {
+   "views": 5,
+   "visitors": 4,
+   "clones": 352
+  },
+  "MaddixSuite": {
+   "views": 3,
+   "visitors": 3,
+   "clones": 165
+  },
+  "arx-plugins": {
+   "views": 2,
+   "visitors": 1,
+   "clones": 182
+  },
+  "Project-Aurora": {
+   "views": 1,
+   "visitors": 1,
+   "clones": 64
+  },
+  "dreamfyre": {
+   "views": 0,
+   "visitors": 0,
+   "clones": 164
+  },
+  "arx-man": {
+   "views": 0,
+   "visitors": 0,
+   "clones": 143
+  },
+  "arx-site": {
+   "views": 0,
+   "visitors": 0,
+   "clones": 71
+  },
+  "arx-bot": {
+   "views": 0,
+   "visitors": 0,
+   "clones": 28
+  }
+ }
+}
