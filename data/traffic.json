@@ -87,96 +87,101 @@
    "clones": 1838
   },
   "2026-12-31": {
-   "views": 1,
-   "visitors": 1,
-   "clones": 239
+   "views": 84,
+   "visitors": 24,
+   "clones": 1374
   },
   "2027-01-01": {
+   "views": 51,
+   "visitors": 9,
+   "clones": 776
+  },
+  "2027-01-02": {
    "views": 0,
    "visitors": 0,
    "clones": 0
   }
  },
  "last14": {
+  "arx-vpn": {
+   "views": 209,
+   "visitors": 34,
+   "clones": 1737
+  },
   "soudaye-parvaz": {
    "views": 135,
    "visitors": 1,
-   "clones": 531
-  },
-  "arx-vpn": {
-   "views": 95,
-   "visitors": 20,
-   "clones": 634
-  },
-  "maddixmhn.github.io": {
-   "views": 51,
-   "visitors": 4,
-   "clones": 4561
+   "clones": 535
   },
   "arx-ai": {
    "views": 44,
    "visitors": 4,
-   "clones": 812
+   "clones": 858
   },
   "Maddix-tools": {
-   "views": 41,
-   "visitors": 7,
-   "clones": 496
+   "views": 42,
+   "visitors": 8,
+   "clones": 522
   },
   "balerion": {
-   "views": 37,
-   "visitors": 2,
-   "clones": 320
+   "views": 36,
+   "visitors": 1,
+   "clones": 372
   },
   "arx-os": {
    "views": 28,
    "visitors": 4,
-   "clones": 530
-  },
-  "DarkWhisper": {
-   "views": 23,
-   "visitors": 9,
-   "clones": 378
+   "clones": 587
   },
   "arxcode": {
-   "views": 21,
+   "views": 25,
    "visitors": 6,
-   "clones": 654
+   "clones": 659
+  },
+  "DarkWhisper": {
+   "views": 24,
+   "visitors": 10,
+   "clones": 388
   },
   "arx-arena": {
-   "views": 15,
+   "views": 18,
    "visitors": 8,
-   "clones": 371
+   "clones": 436
   },
-  "maddixmhn": {
-   "views": 13,
+  "faranlms": {
+   "views": 6,
    "visitors": 5,
-   "clones": 970
+   "clones": 765
   },
   "x-ray": {
    "views": 6,
    "visitors": 4,
    "clones": 694
   },
-  "faranlms": {
-   "views": 5,
+  "arx-studio": {
+   "views": 4,
+   "visitors": 1,
+   "clones": 77
+  },
+  "arx-bot": {
+   "views": 4,
    "visitors": 4,
-   "clones": 352
+   "clones": 41
+  },
+  "arx-plugins": {
+   "views": 3,
+   "visitors": 2,
+   "clones": 183
   },
   "MaddixSuite": {
    "views": 3,
    "visitors": 3,
-   "clones": 165
-  },
-  "arx-plugins": {
-   "views": 2,
-   "visitors": 1,
-   "clones": 182
+   "clones": 178
   },
   "Project-Aurora": {
-   "views": 1,
-   "visitors": 1,
-   "clones": 64
+   "views": 2,
+   "visitors": 2,
+   "clones": 67
   },
   "dreamfyre": {
    "views": 0,
@@ -186,17 +191,12 @@
   "arx-man": {
    "views": 0,
    "visitors": 0,
-   "clones": 143
+   "clones": 145
   },
   "arx-site": {
    "views": 0,
    "visitors": 0,
-   "clones": 71
-  },
-  "arx-bot": {
-   "views": 0,
-   "visitors": 0,
-   "clones": 28
+   "clones": 87
   }
  }
 }
