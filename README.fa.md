@@ -318,7 +318,7 @@ flowchart LR
 
 `Ruby` `Vue` `WireGuard`
 
-[باز کردن](https://whisker-site.vercel.app) · [کد](https://github.com/maddixmhn/DarkWhisper)
+[کد](https://github.com/maddixmhn/DarkWhisper)
 
 </details>
 

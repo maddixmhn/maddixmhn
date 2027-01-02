@@ -306,7 +306,7 @@ flowchart LR
 
 `Ruby` `Vue` `WireGuard`
 
-[Open](https://whisker-site.vercel.app) · [Code](https://github.com/maddixmhn/DarkWhisper)
+[Code](https://github.com/maddixmhn/DarkWhisper)
 
 </details>
 
